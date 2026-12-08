@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta name="dashboard-mode" content="static"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Datasets · transactionlab</title><link rel="stylesheet" href="./style.css"><script src="./api.js" defer></script><script src="./datasets.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Ir para as análises</a>
+<aside class="sidebar">
+  <a class="brand" href="./" aria-label="Benchmark local, início"><span class="brand-icon">▥</span><span>transaction<span class="brand-light">lab</span></span></a>
+  <div class="workspace">ESPAÇO DE PESQUISA</div>
+  <nav aria-label="Navegação principal"><a class="nav-link active" aria-current="page" href="./datasets.html"><span aria-hidden="true">▤</span> Datasets</a><a class="nav-link" href="./"><span aria-hidden="true">▦</span> Comparação</a><a class="nav-link" href="./#executions"><span aria-hidden="true">☷</span> Execuções </a></nav>
+  <div class="context"><span class="eyebrow">CATÁLOGO DE DADOS</span><strong>Datasets</strong><p>Análises descritivas</p><div class="context-line"></div><small>Sete fontes analisadas</small><p>Volumes, protocolos, rótulos e qualidade dos dados</p></div>
+  <div class="sidebar-bottom"><span class="local-dot"></span> Resultados publicados <p>Leitura dos artefatos salvos<br>Contratos de avaliação v1.0 / v1.1</p></div>
+</aside>
+<main id="main">
+  <header class="topbar"><div class="breadcrumb">Pesquisa <span>/</span> <strong>Datasets</strong></div><span class="readonly">Somente leitura</span></header>
+  <section class="heading"><div><div class="eyebrow">ANÁLISES DOS DADOS</div><h1>Visão geral dos datasets</h1><p>Compare o volume, as características e as tarefas alvo das sete bases analisadas.</p></div><div class="header-actions"><button id="refreshOverview" class="button secondary">Atualizar análises</button><a href="./" class="button primary">Ver benchmarks</a></div></section>
+  <section class="panel dataset-comparison" aria-labelledby="datasetComparisonTitle">
+    <div class="panel-title"><div><div class="eyebrow">TODAS AS BASES</div><h2 id="datasetComparisonTitle">Datasets lado a lado</h2><p>Totais da fonte completa analisada, antes das divisões de treino e teste.</p></div><span id="datasetComparisonCount" class="subtle-tag">Carregando…</span></div>
+    <div id="datasetComparison" role="status">Carregando comparação…</div>
+    <p class="overview-footnote">Cada base mantém sua unidade: transações, transferências ou linhas de produtos. As entidades são cartões, usuários, contas ou clientes, conforme indicado.</p>
+  </section>
+  <details id="datasetDetails" class="dataset-details"><summary>Explorar análises de um dataset</summary>
+  <section class="panel dataset-overview" id="datasets" aria-labelledby="overviewTitle">
+    <div class="panel-title"><div><div class="eyebrow">ANÁLISES DOS DADOS</div><h2 id="overviewTitle">Análises disponíveis</h2><p>Estatísticas descritivas dos relatórios salvos · sem treinamento de modelos</p></div><div class="filter"><label for="overviewDataset">Explorar dataset</label><select id="overviewDataset" disabled></select></div></div>
+    <p id="overviewStatus" class="overview-status" role="status">Carregando análises…</p>
+    <div id="overviewContent" hidden></div>
+  </section>
+  </details>
+  <footer><span>transactionlab <span class="footer-dot">·</span> Análises dos datasets</span><span>Estatísticas dos relatórios exportados.</span></footer>
+</main>
+</body></html>
